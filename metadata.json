@@ -1,0 +1,6 @@
+{
+  "name": "ScholarPlan — Student Study Planner",
+  "description": "A responsive blue-and-white Student Study Planner for college students to organize daily study tasks, priorities, subjects, and due dates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
